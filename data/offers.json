@@ -10,8 +10,8 @@
       "provider": "RackNerd",
       "title": "RackNerd 1 GB KVM VPS",
       "source_url": "https://www.racknerd.com/BlackFriday/",
-      "fetched_at": "2026-12-13T21:50:02+00:00",
-      "source_sha256": "581b54f48ff270efbff94d8d5757fc07f51367f2d43581748a6432d33e1b378b",
+      "fetched_at": "2026-12-14T14:21:49+00:00",
+      "source_sha256": "ad8bf985d7ee4615639a79fb28166fde617605f6343a0c1b87d1984736f2f023",
       "id": "racknerd-1-gb-kvm-vps-usd"
     },
     {
@@ -24,8 +24,8 @@
       "provider": "RackNerd",
       "title": "RackNerd 2 GB KVM VPS",
       "source_url": "https://www.racknerd.com/BlackFriday/",
-      "fetched_at": "2026-12-13T21:50:02+00:00",
-      "source_sha256": "581b54f48ff270efbff94d8d5757fc07f51367f2d43581748a6432d33e1b378b",
+      "fetched_at": "2026-12-14T14:21:49+00:00",
+      "source_sha256": "ad8bf985d7ee4615639a79fb28166fde617605f6343a0c1b87d1984736f2f023",
       "id": "racknerd-2-gb-kvm-vps-usd"
     },
     {
@@ -38,8 +38,8 @@
       "provider": "RackNerd",
       "title": "RackNerd 4 GB KVM VPS",
       "source_url": "https://www.racknerd.com/BlackFriday/",
-      "fetched_at": "2026-12-13T21:50:02+00:00",
-      "source_sha256": "581b54f48ff270efbff94d8d5757fc07f51367f2d43581748a6432d33e1b378b",
+      "fetched_at": "2026-12-14T14:21:49+00:00",
+      "source_sha256": "ad8bf985d7ee4615639a79fb28166fde617605f6343a0c1b87d1984736f2f023",
       "id": "racknerd-4-gb-kvm-vps-usd"
     },
     {
@@ -52,8 +52,8 @@
       "provider": "RackNerd",
       "title": "RackNerd 6 GB KVM VPS",
       "source_url": "https://www.racknerd.com/BlackFriday/",
-      "fetched_at": "2026-12-13T21:50:02+00:00",
-      "source_sha256": "581b54f48ff270efbff94d8d5757fc07f51367f2d43581748a6432d33e1b378b",
+      "fetched_at": "2026-12-14T14:21:49+00:00",
+      "source_sha256": "ad8bf985d7ee4615639a79fb28166fde617605f6343a0c1b87d1984736f2f023",
       "id": "racknerd-6-gb-kvm-vps-usd"
     },
     {
@@ -66,8 +66,8 @@
       "provider": "RackNerd",
       "title": "RackNerd 8 GB KVM VPS",
       "source_url": "https://www.racknerd.com/BlackFriday/",
-      "fetched_at": "2026-12-13T21:50:02+00:00",
-      "source_sha256": "581b54f48ff270efbff94d8d5757fc07f51367f2d43581748a6432d33e1b378b",
+      "fetched_at": "2026-12-14T14:21:49+00:00",
+      "source_sha256": "ad8bf985d7ee4615639a79fb28166fde617605f6343a0c1b87d1984736f2f023",
       "id": "racknerd-8-gb-kvm-vps-usd"
     }
   ],
@@ -75,23 +75,23 @@
     {
       "provider": "RackNerd",
       "source_url": "https://www.racknerd.com/BlackFriday/",
-      "checked_at": "2026-12-13T21:50:02+00:00",
+      "checked_at": "2026-12-14T14:21:49+00:00",
       "status": "verified",
-      "source_sha256": "581b54f48ff270efbff94d8d5757fc07f51367f2d43581748a6432d33e1b378b"
+      "source_sha256": "ad8bf985d7ee4615639a79fb28166fde617605f6343a0c1b87d1984736f2f023"
     },
     {
       "provider": "Vultr",
       "source_url": "https://www.vultr.com/pricing/",
-      "checked_at": "2026-12-13T21:50:02+00:00",
+      "checked_at": "2026-12-14T14:21:49+00:00",
       "status": "unavailable",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "provider": "DigitalOcean",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "checked_at": "2026-12-13T21:50:02+00:00",
+      "checked_at": "2026-12-14T14:21:49+00:00",
       "status": "no_verified_prices",
-      "source_sha256": "3516c9fd9e463e6e6257eadd310cabd0a47b8bdfcbd97fe45a411f04c1a6e8a2"
+      "source_sha256": "b3c16d385fa09df2266d1bf84ba5d9baedace29c924ad033176749ae6f173e78"
     }
   ]
 }
